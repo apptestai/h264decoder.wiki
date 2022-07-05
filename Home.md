@@ -5,3 +5,8 @@
 4. 아래와 같이 "로 묶어서 실행시키니 build가 되었다. 
 
 `  cmake "-DCMAKE_TOOLCHAIN_FILE=..\..\vcpkg\scripts\buildsystems\vcpkg.cmake"  .. `
+
+
+--상단에서 할 때는 아래와 같이 한다. 
+
+`>python setup.py build_ext --cmake-args="-DCMAKE_TOOLCHAIN_FILE=..\\vcpkg\\scripts\\buildsystems\\vcpkg.cmake"`
