@@ -3,4 +3,5 @@
 2. 기존에 만들어진 build 폴더 아래를 모두 삭제하고 
 3. cd build 한 후 
 4. 아래와 같이 "로 묶어서 실행시키니 build가 되었다. 
-  cmake "-DCMAKE_TOOLCHAIN_FILE=..\..\vcpkg\scripts\buildsystems\vcpkg.cmake"  .. 
+
+`  cmake "-DCMAKE_TOOLCHAIN_FILE=..\..\vcpkg\scripts\buildsystems\vcpkg.cmake"  .. `
